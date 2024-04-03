@@ -13,7 +13,7 @@ python3 -m pip install dist/*.whl
 ```
 
 ## Documentation
-# Requirements:
+### Requirements:
 
 The code has been tested on Python version 3.11 and is not guaranteed to work with other python versions. 
 
@@ -23,6 +23,11 @@ The following  modules are required to install general_tamsat_alert:
 * scipy
 * fastroc
 
-In addition, datetime is required to set the input parameters for some functions
+Additional requirement for setting input parameters for some functions: 
+* datetime 
+
+### Running the code:
+
+The code runs via the function do_forecasts(), which takes in a netcdf file containing time series data and outputs an xarray object containing an ensemble forecast, and associated statistics
 
 
