@@ -59,12 +59,13 @@ The code runs via the function do_forecasts(), which takes in a netcdf file cont
     ens_mean: weighted ensemble mean (dimensions <datafile geographic dimensions>)
     ens_std: weighted ensemble standard deviation (dimensions <datafile geographic dimensions>)
 
-### Further details about the date inputs:
+### Further details about the date inputs and the ensemble statistics:
 
 Three dates need to be specified by the user:
 * init_date is the date on which the user sets off the forecast. It is assumed that the values of variable to be forecast are unknown after init_date
 * poi_start is the start of the user's period of interest (for example, the start of the growing season)
 * poi_end is the end of the user's period of interest (for example, harvest date)
+
 Note that the period of interest can be either entirely in the future (i.e. after init_date) or partially in the past and partially in the future. The system does not allow users to specify a period of interest entirely in the past. These concepts are illustrated below:
 ![sketch illustrating the POI](https://gws-access.jasmin.ac.uk/public/tamsat/tamsat_alert/doc_figures.png)
 
