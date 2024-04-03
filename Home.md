@@ -13,15 +13,15 @@ python3 -m pip install dist/*.whl
 ```
 
 ## Documentation
-#Requirements:
+# Requirements:
 
 The code has been tested on Python version 3.11 and is not guaranteed to work with other python versions. 
 
 The following  modules are required to install general_tamsat_alert:
-xarray
-numpy
-scipy
-fastroc
+* xarray
+* numpy
+* scipy
+* fastroc
 
 In addition, datetime is required to set the input parameters for some functions
 
