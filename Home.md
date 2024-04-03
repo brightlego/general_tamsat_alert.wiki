@@ -66,6 +66,11 @@ Three dates need to be specified by the user:
 * poi_start is the start of the user's period of interest (for example, the start of the growing season)
 * poi_end is the end of the user's period of interest (for example, harvest date)
 
-Note that the period of interest can be either entirely in the future (i.e. after init_date) or partially in the past and partially in the future. The system does not allow users to specify a period of interest entirely in the past. These concepts are illustrated below:
+Note that:
+1. the period of interest can be either entirely in the future (i.e. after init_date) or partially in the past and partially in the future. The system does not allow users to specify a period of interest entirely in the past. These concepts are illustrated below:
 ![sketch illustrating the POI](https://gws-access.jasmin.ac.uk/public/tamsat/tamsat_alert/doc_figures.png)
+2. If the period of interest start and end (poi_start and poi_end) are set to the same date, a snapshot forecast is produced for a single date in the future. 
+3.
+
+
 
