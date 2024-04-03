@@ -28,9 +28,11 @@ Additional requirement for setting input parameters for some functions:
 
 ### Running the code:
 
-The code runs via the function do_forecasts(), which takes in a netcdf file containing time series data and outputs an xarray object containing an ensemble forecast, and associated statistics
+The code runs via the function do_forecasts(), which takes in a netcdf file containing time series data and outputs an xarray object containing an ensemble forecast, and associated statistics.
 
-    Function that ingests time series data and produces ensemble forecasts using the TAMSAT-ALERT method
+#### do_forecast() inputs and outputs:
+
+    do_forecast is a function that ingests time series data and produces ensemble forecasts using the TAMSAT-ALERT method
     
     Input parameters
     ----------------
