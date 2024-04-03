@@ -63,7 +63,7 @@ The code runs via the function do_forecasts(), which takes in a netcdf file cont
     Example function call:
     ---------------------
     import datetime as dtmod
-    from general_tamsat_alert import do_forecasts
+    from general_tamsat_alert import do_forecast
 
     field_name='precip'
     time_label='time'
