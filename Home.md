@@ -97,5 +97,7 @@ Note that:
 3. The ensemble statistics output by do_forecast() are derived for the period of interest only - i.e. ens_mean and ens_std are the ensemble mean and standard deviation of all of the ensemble members during the period of interest.
 4. The length of the forecast is determined automatically by the system as the maximum period encompassed by poi_start, init_date and poi_end. It is not possible to run the forecasts beyond the end of period of interest.
 
-
+### Demo
+A demonstration of the code for making SST and precipitation forecasts is available at: https://gws-access.jasmin.ac.uk/public/tamsat/tamsat_alert/demo.zip 
+The demo includes a jupyter notebook and the required netcdf data files
 
