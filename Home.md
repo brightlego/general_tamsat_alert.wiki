@@ -79,7 +79,7 @@ The code runs via the function do_forecasts(), which takes in a netcdf file cont
 
     tmpout=do_forecast(datafile,field_name,init_date,poi_start,poi_end,
                     time_label,period,weights_flag,weighting_data_file,
-                    weighting_strength)
+                    weighting_strength,do_increments)
     
     The example function call uses regridded and subset GPCC precipiation data, and the Oceanic Nino Index provided by NOAA. Convenience copies of these datasets can be found in https://gws-access.jasmin.ac.uk/public/tamsat/tamsat_alert/example_data/
 
