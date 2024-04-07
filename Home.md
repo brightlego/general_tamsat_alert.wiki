@@ -58,8 +58,8 @@ The code runs via the function do_forecasts(), which takes in a netcdf file cont
     weights: array containing the the weights applied to each ensemble member at each point in space (dimensions <datafile geographical dimensions>, ensemble). Note that in the current version of the code, weights is constant over the geographical domain
     ens_mean: weighted ensemble mean (dimensions <datafile geographic dimensions>)
     ens_std: weighted ensemble standard deviation (dimensions <datafile geographic dimensions>)
+    clim: climatology of the data in datafile (based on the user specified periodicity)
     
-
     Example function call:
     ---------------------
     import datetime as dtmod
